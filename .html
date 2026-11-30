@@ -1,0 +1,1263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Crave &amp; Co. | Fresh Food &amp; Deals</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- TAX STRIP -->
+    <div class="tax-strip">
+        All the prices are exclusive of sales tax
+    </div>
+
+    <!-- HEADER -->
+    <header class="topbar">
+
+        <div class="header-left">
+
+            <button type="button" class="pill pickup" id="pickupBtn">
+                <span class="round-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                </span>
+
+                <span>
+                    <small>PICKUP</small>
+                    <b>CRAVE &amp; CO.</b>
+                </span>
+
+                <span>&rsaquo;</span>
+            </button>
+
+            <a href="tel:02138899998" class="pill phone">
+                <span class="round-icon">
+                    <i class="fa-solid fa-phone"></i>
+                </span>
+                <b>(021) 38899998</b>
+            </a>
+
+        </div>
+
+        <!-- LOGO -->
+        <a href="#home" class="brand">
+            
+            <strong>Crave&amp;Co.</strong>
+            <small>EST. 2011</small>
+        </a>
+
+        <div class="header-right">
+
+            <button type="button" class="reservation-btn" id="reservationOpen">
+                Reservation Form
+            </button>
+
+            <button type="button" class="icon-btn" id="cartOpen" aria-label="Open Cart">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span id="cartCount">0</span>
+            </button>
+
+            <button type="button" class="icon-btn menu-open" id="menuOpen" aria-label="Open Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+        </div>
+
+    </header>
+
+    <!-- SIDEBAR NAVIGATION -->
+    <aside class="nav-drawer" id="navDrawer" aria-label="Main Navigation">
+
+        <div class="drawer-header">
+            <h3>Crave &amp; Co.</h3>
+            <button type="button" class="drawer-close" id="drawerClose" aria-label="Close Menu">
+                &times;
+            </button>
+        </div>
+
+        <div class="drawer-content">
+
+            <a href="#online-deals" class="drawer-btn">
+                <i class="fa-solid fa-tags"></i>
+                <span>Online Deals</span>
+            </a>
+
+            <a href="#reservationModal" class="drawer-btn" id="drawerReservation">
+                <i class="fa-regular fa-calendar-check"></i>
+                <span>Reservation Form</span>
+            </a>
+
+            <a href="policy.html" class="drawer-btn">
+                <i class="fa-regular fa-file-lines"></i>
+                <span>Return, Refund &amp; Exchange Policy</span>
+            </a>
+
+            <!-- MENU DROPDOWN -->
+            <div class="drawer-dropdown">
+
+                <button type="button" class="drawer-btn dropdown-toggle" id="menuDropdownBtn">
+                    <div class="btn-left">
+                        <i class="fa-solid fa-utensils"></i>
+                        <span>Menu</span>
+                    </div>
+                    <i class="fa-solid fa-chevron-down dropdown-arrow"></i>
+                </button>
+
+                <div class="sub-menu" id="subMenu">
+                    <a href="#popular">Popular Items</a>
+                    <a href="#deals">Deals</a>
+                    <a href="#burgers">Burgers</a>
+                    <a href="#sandwiches">Sandwiches</a>
+                    <a href="#italian">Italian</a>
+                    <a href="#beverages">Beverages</a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+    <!-- OVERLAY -->
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+
+    <main id="home">
+
+        <!-- HERO SECTION -->
+        <section class="hero-wrap">
+
+            <div class="hero-copy">
+
+                <p class="eyebrow">
+                    A LITTLE SOMETHING FOR EVERY CRAVING
+                </p>
+
+                <h1>
+                    Enjoy up to <em>30%</em> off
+                </h1>
+
+                <p class="hero-sub">
+                    Get your favorite meals delivered fresh,
+                    right to your door.
+                </p>
+
+                <a href="#popular" class="light-btn">
+                    ORDER TODAY <span>&rarr;</span>
+                </a>
+
+            </div>
+
+            <!-- HERO SLIDER -->
+            <div class="hero-photo" id="heroPhoto">
+
+                <div class="hero-caption">
+                    <span>Freshly prepared</span>
+                    <b>Made with love, served with flavour.</b>
+                </div>
+
+                <button type="button" class="slider-arrow prev" id="prevSlide" aria-label="Previous Slide">
+                    &lsaquo;
+                </button>
+                <button type="button" class="slider-arrow next" id="nextSlide" aria-label="Next Slide">
+                    &rsaquo;
+                </button>
+                <div class="slide-dots" id="slideDots"></div>
+
+            </div>
+
+        </section>
+
+        <!-- Dark Green Category Bar -->
+        <nav class="category-nav-bar" aria-label="Food Categories">
+            <div class="container cat-container">
+
+                <a href="#popular" class="cat-card active">
+                    <div class="cat-icon-box">
+                        <img src="https://assets.indolj.io/upload/1782134291-ONLINEDEALS.png?q=10" alt="Best Selling"
+                            class="cat-img" />
+                    </div>
+                    <span>Best Selling</span>
+                </a>
+
+                <a href="#deals" class="cat-card">
+                    <div class="cat-icon-box">
+                        <img src="https://assets.indolj.io/upload/1782075446-DEALS.png?q=10" alt="Deals"
+                            class="cat-img" />
+                    </div>
+                    <span>Deals</span>
+                </a>
+
+                <a href="#burgers" class="cat-card">
+                    <div class="cat-icon-box">
+                        <img src="https://assets.indolj.io/upload/1782075327-BURGER.png?q=10" alt="Burgers"
+                            class="cat-img" />
+                    </div>
+                    <span>Burgers</span>
+                </a>
+
+                <a href="#sandwiches" class="cat-card">
+                    <div class="cat-icon-box">
+                        <img src="https://assets.indolj.io/upload/1782075882-SANDWICHES.png?q=10" alt="Sandwiches"
+                            class="cat-img" />
+                    </div>
+                    <span>Sandwiches</span>
+                </a>
+
+                <a href="#italian" class="cat-card">
+                    <div class="cat-icon-box">
+                        <img src="https://assets.indolj.io/upload/1782075658-ITALIAN.png?q=10" alt="Italian"
+                            class="cat-img" />
+                    </div>
+                    <span>Italian</span>
+                </a>
+
+                <a href="#bbq" class="cat-card">
+                    <div class="cat-icon-box">
+                        <img src="https://assets.indolj.io/upload/1782134255-BBQ.png?q=10" alt="BBQ" class="cat-img" />
+                    </div>
+                    <span>BBQ</span>
+                </a>
+
+                <a href="#roll" class="cat-card">
+                    <div class="cat-icon-box">
+                        <img src="https://assets.indolj.io/upload/1782075915-WRAPS.png?q=10" alt="Rolls & Wraps"
+                            class="cat-img" />
+                    </div>
+                    <span>Rolls &amp; Wraps</span>
+                </a>
+
+                <a href="#desi tarka" class="cat-card">
+                    <div class="cat-icon-box">
+                        <img src="https://assets.indolj.io/upload/1782075494-DESITARKA.png?q=10" alt="Desi Tarka"
+                            class="cat-img" />
+                    </div>
+                    <span>Desi Tarka</span>
+                </a>
+
+                <a href="#beverages" class="cat-card">
+                    <div class="cat-icon-box">
+                        <img src="https://assets.indolj.io/upload/1782075393-COLDBEVERAGES.png?q=10" alt="Beverages"
+                            class="cat-img" />
+                    </div>
+                    <span>Beverages</span>
+                </a>
+
+            </div>
+        </nav>
+
+        <!-- SEARCH SECTION -->
+        <section class="search-section">
+
+            <div class="search-box">
+
+                <span class="search-symbol">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </span>
+
+                <input type="search" id="searchInput" placeholder="Search for DEAL 02, burger, pasta..."
+                    autocomplete="off">
+
+                <button type="button" id="searchButton" aria-label="Search">
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+                <div class="search-results" id="searchResults"></div>
+
+            </div>
+
+        </section>
+
+        <!-- Popular Items Section -->
+        <section class="popular-section" id="popular">
+            <div class="container">
+                <div class="section-title-box">
+                    <span class="fire-icon">&#128293;</span>
+                    <div>
+                        <h2>Popular Items</h2>
+                        <p>Most ordered right now</p>
+                    </div>
+                </div>
+
+                <div class="popular-grid">
+                    <!-- Item 1 -->
+                    <div class="food-card">
+                        <div class="food-img-box">
+                            <img src="https://assets.indolj.io/upload/1749404438-DSC09790.JPG?q=10"
+                                alt="Alfredo Fettuccine" />
+                            <button type="button" class="plus-btn" aria-label="Add Alfredo Fettuccine">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                        <div class="food-details">
+                            <h3>ALFREDO FETTUCCINE...</h3>
+                            <div class="price-box">
+                                <span class="old-price">Rs. 1295</span>
+                                <span class="new-price">Rs. 1036</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="food-card">
+                        <div class="food-img-box">
+                            <img src="https://assets.indolj.io/upload/1752779236-CHICKEN%20CHOWMEIN.JPG?q=10"
+                                alt="Chicken Chowmein" />
+                            <span class="chili-badge"><i class="fa-solid fa-pepper-hot"></i></span>
+                            <button type="button" class="plus-btn" aria-label="Add Chicken Chowmein">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                        <div class="food-details">
+                            <h3>CHICKEN CHOWMEIN</h3>
+                            <div class="price-box">
+                                <span class="from-lbl">From</span>
+                                <span class="old-price">Rs. 695</span>
+                                <span class="new-price">Rs. 521</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="food-card">
+                        <div class="food-img-box">
+                            <img src="https://assets.indolj.io/upload/1752780232-804%20SINGAPOREAN%20RICE.JPG?q=10"
+                                alt="Singaporean Rice" />
+                            <button type="button" class="plus-btn" aria-label="Add Singaporean Rice">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                        <div class="food-details">
+                            <h3>SINGAPOREAN RICE</h3>
+                            <div class="price-box">
+                                <span class="from-lbl">From</span>
+                                <span class="old-price">Rs. 695</span>
+                                <span class="new-price">Rs. 556</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 4 -->
+                    <div class="food-card">
+                        <div class="food-img-box">
+                            <img src="https://assets.indolj.io/upload/1746736392-998%20CHICKEN%20TIKKA%20(CHEST).JPG?q=10"
+                                alt="Chicken Tikka" />
+                            <button type="button" class="plus-btn" aria-label="Add Chicken Tikka">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                        <div class="food-details">
+                            <h3>CHICKEN TIKKA</h3>
+                            <div class="price-box">
+                                <span class="from-lbl">From</span>
+                                <span class="old-price">Rs. 695</span>
+                                <span class="new-price">Rs. 556</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Online Deals Section -->
+        <section class="menu-section" id="online-deals">
+            <div class="container">
+
+                <div class="category-banner-wrapper">
+                    <img src="https://assets.indolj.io/upload/1744105001-Category-Banner-Final-2.jpg?q=10"
+                        alt="Online Deals Banner" class="banner-img" />
+                </div>
+
+                <div class="deals-grid">
+
+                    <div class="deal-row-card">
+                        <div class="deal-text">
+                            <h4>ONLINE DEAL 01</h4>
+                            <p>Serves 1 OR 2 --- Any Two Chicken Rolls of Your Choice</p>
+                            <div class="deal-price">Rs. 600</div>
+                        </div>
+                        <div class="deal-img-box">
+                            <img src="https://assets.indolj.io/upload/1752784689-ONLINE%20DEAL%2001-.jpg?q=10"
+                                alt="Online Deal 01" />
+                            <button type="button" class="plus-btn-sm" aria-label="Add Online Deal 01">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="deal-row-card">
+                        <div class="deal-text">
+                            <h4>ONLINE DEAL 02</h4>
+                            <p>Serves 1 OR 2 --- Chicken Tikka (Leg), Chicken Boti Roll &amp; Paratha</p>
+                            <div class="deal-price">Rs. 940</div>
+                        </div>
+                        <div class="deal-img-box">
+                            <img src="https://assets.indolj.io/upload/1752784716-ONLINE%20DEAL%2002.JPG?q=10"
+                                alt="Online Deal 02" />
+                            <button type="button" class="plus-btn-sm" aria-label="Add Online Deal 02">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="deal-row-card">
+                        <div class="deal-text">
+                            <h4>ONLINE DEAL 03</h4>
+                            <p>Serves 1 OR 2 --- Zinger Burger (Value), Any Chicken Roll of Your Choice &amp; Drink</p>
+                            <div class="deal-price">Rs. 895</div>
+                        </div>
+                        <div class="deal-img-box">
+                            <img src="https://assets.indolj.io/upload/1752784743-ONLINE%20DEAL%2003.JPG?q=10"
+                                alt="Online Deal 03" />
+                            <button type="button" class="plus-btn-sm" aria-label="Add Online Deal 03">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="deal-row-card">
+                        <div class="deal-text">
+                            <h4>ONLINE DEAL 04</h4>
+                            <p>Serves 1 OR 2 --- BBQ Chicken Burger (Value) &amp; Chicken Chowmein (Value)</p>
+                            <div class="deal-price">Rs. 945</div>
+                        </div>
+                        <div class="deal-img-box">
+                            <img src="https://assets.indolj.io/upload/1752784763-ONLINE%20DEAL%2004%20(2).JPG?q=10"
+                                alt="Online Deal 04" />
+                            <button type="button" class="plus-btn-sm" aria-label="Add Online Deal 04">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="deal-row-card">
+                        <div class="deal-text">
+                            <h4>ONLINE DEAL 05</h4>
+                            <p>Serves 1 OR 2 --- 2 Pcs of Chicken Chops, Half Skew of Malai Boti &amp; Paratha</p>
+                            <div class="deal-price">Rs. 945</div>
+                        </div>
+                        <div class="deal-img-box">
+                            <img src="https://assets.indolj.io/upload/1752787117-ONLINE%20DEAL%2005.JPG?q=10"
+                                alt="Online Deal 05" />
+                            <button type="button" class="plus-btn-sm" aria-label="Add Online Deal 05">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="deal-row-card">
+                        <div class="deal-text">
+                            <h4>ONLINE DEAL 06</h4>
+                            <p>Serves 2 OR 3 --- American Grilled Sandwich &amp; Singaporean Rice (Value)</p>
+                            <div class="deal-price">Rs. 1395</div>
+                        </div>
+                        <div class="deal-img-box">
+                            <img src="https://assets.indolj.io/upload/1752784815-ONLINE%20DEAL%2006.JPG?q=10"
+                                alt="Online Deal 06" />
+                            <button type="button" class="plus-btn-sm" aria-label="Add Online Deal 06">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Deals Section -->
+        <section class="menu-section" id="deals">
+            <div class="container">
+
+                <div class="category-banner-wrapper">
+                    <img src="https://assets.indolj.io/upload/1728136636-deals.png?q=10" alt="Deals Banner"
+                        class="banner-img" />
+                </div>
+
+                <div class="deals-grid">
+
+                    <div class="deal-row-card">
+                        <div class="deal-text">
+                            <h4>DEAL 01</h4>
+                            <p>Serves 1 --- Zinger Burger, Fries, Coleslaw &amp; Drink</p>
+                            <div class="deal-price">Rs. 600</div>
+                        </div>
+                        <div class="deal-img-box">
+                            <img src="https://assets.indolj.io/upload/1752771291-DEAL%2001%20(2).JPG?q=10"
+                                alt="Deal 01" />
+                            <button type="button" class="plus-btn-sm" aria-label="Add Deal 01">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="deal-row-card">
+                        <div class="deal-text">
+                            <h4>DEAL 02</h4>
+                            <p>Serves 1 -- Half serving of Bihari Tikka (Thigh Piece), Chicken Roll, Paratha &amp; Drink
+                            </p>
+                            <div class="deal-price">Rs. 840</div>
+                        </div>
+                        <div class="deal-img-box">
+                            <img src="https://assets.indolj.io/upload/1752771319-DEAL%2002.JPG?q=10" alt="Deal 02" />
+                            <button type="button" class="plus-btn-sm" aria-label="Add Deal 02">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="deal-row-card">
+                        <div class="deal-text">
+                            <h4>DEAL 03</h4>
+                            <p>Serves 1 --- Chicken Tikka (Leg), Paratha &amp; Soft Drink</p>
+                            <div class="deal-price">Rs. 795</div>
+                        </div>
+                        <div class="deal-img-box">
+                            <img src="https://assets.indolj.io/upload/1752771384-DEAL%2003.JPG?q=10" alt="Deal 03" />
+                            <button type="button" class="plus-btn-sm" aria-label="Add Deal 03">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="deal-row-card">
+                        <div class="deal-text">
+                            <h4>DEAL 04</h4>
+                            <p>Serves 1 OR 2 -- Zinger Burger, Fried Drum Stick, Fries, Coleslaw &amp; Soft Drink</p>
+                            <div class="deal-price">Rs. 670</div>
+                        </div>
+                        <div class="deal-img-box">
+                            <img src="https://assets.indolj.io/upload/1752771410-DEAL%2004.JPG?q=10" alt="Deal 04" />
+                            <button type="button" class="plus-btn-sm" aria-label="Add Deal 04">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Burgers Section -->
+        <section class="menu-section" id="burgers">
+            <div class="container">
+
+                <div class="category-banner-wrapper">
+                    <img src="https://assets.indolj.io/upload/1728136687-burgers.png?q=10" alt="Burgers Banner"
+                        class="banner-img" />
+                </div>
+
+                <div class="deals-grid">
+
+                    <div class="deal-row-card">
+                        <div class="deal-text">
+                            <h4>Classic Beef Burger</h4>
+                            <p>Grilled patty combined with cheese slice, lettuce and sauce; served with fries &amp;
+                                coleslaw.</p>
+                            <div class="deal-price">Rs. 600</div>
+                        </div>
+                        <div class="deal-img-box">
+                            <img src="https://assets.indolj.io/upload/1746824894-211%20TEXAS%20BEEF%20BURGER.JPG?q=10"
+                                alt="Classic Beef Burger" />
+                            <button type="button" class="plus-btn-sm" aria-label="Add Classic Beef Burger">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="deal-row-card">
+                        <div class="deal-text">
+                            <h4>Double Patty Cheese Burger</h4>
+                            <p>Beef patty, melted cheese, fries and slaw</p>
+                            <div class="deal-price">Rs. 940</div>
+                        </div>
+                        <div class="deal-img-box">
+                            <img src="https://assets.indolj.io/upload/1746824990-202%20CLASSIC%20BEEF%20BURGER%20(2).JPG?q=10"
+                                alt="Double Patty Cheese Burger" />
+                            <button type="button" class="plus-btn-sm" aria-label="Add Double Patty Cheese Burger">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="deal-row-card">
+                        <div class="deal-text">
+                            <h4>Smoky BBQ Burger</h4>
+                            <p>Beef patty, BBQ sauce, caramelised onions</p>
+                            <div class="deal-price">Rs. 895</div>
+                        </div>
+                        <div class="deal-img-box">
+                            <img src="https://assets.indolj.io/upload/1746824990-202%20CLASSIC%20BEEF%20BURGER%20(2).JPG?q=10"
+                                alt="Smoky BBQ Burger" />
+                            <button type="button" class="plus-btn-sm" aria-label="Add Smoky BBQ Burger">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="deal-row-card">
+                        <div class="deal-text">
+                            <h4>Onion Melt Burger</h4>
+                            <p>Beef patty, grilled onions, cheese sauce</p>
+                            <div class="deal-price">Rs. 945</div>
+                        </div>
+                        <div class="deal-img-box">
+                            <img src="https://assets.indolj.io/upload/1746824913-209%20MUSHROOMELLA%20BEEF%20BURGER%20(4).JPG?q=10"
+                                alt="Onion Melt Burger" />
+                            <button type="button" class="plus-btn-sm" aria-label="Add Onion Melt Burger">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="deal-row-card">
+                        <div class="deal-text">
+                            <h4>Crispy Zinger Burger</h4>
+                            <p>Crispy chicken fillet, lettuce, creamy sauce</p>
+                            <div class="deal-price">Rs. 945</div>
+                        </div>
+                        <div class="deal-img-box">
+                            <img src="https://assets.indolj.io/upload/1752776788-CRISPY%20ZINGER%20BURGER.JPG?q=10"
+                                alt="Crispy Zinger Burger" />
+                            <button type="button" class="plus-btn-sm" aria-label="Add Crispy Zinger Burger">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="deal-row-card">
+                        <div class="deal-text">
+                            <h4>CHICKEN ROYAL BURGER</h4>
+                            <p>Crunchy boneless chicken fillet (100g) topped with cheddar cheese, black olives,
+                                jalapenos,
+                                homemade sauce and onions. Served with fries &amp; coleslaw.</p>
+                            <div class="deal-price">Rs. 1395</div>
+                        </div>
+                        <div class="deal-img-box">
+                            <img src="https://assets.indolj.io/upload/1752775813-CHICKEN%20ROYAL%20BURGER%20(2).JPG?q=10"
+                                alt="Chicken Royal Burger" />
+                            <button type="button" class="plus-btn-sm" aria-label="Add Chicken Royal Burger">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Sandwiches Section -->
+        <section class="menu-section" id="sandwiches">
+            <div class="container">
+
+                <div class="category-banner-wrapper">
+                    <img src="https://assets.indolj.io/upload/1731911110-IMG-20241118-WA0031.jpg?q=10"
+                        alt="Sandwiches Banner" class="banner-img" />
+                </div>
+
+                <div class="deals-grid">
+
+                    <div class="deal-row-card">
+                        <div class="deal-text">
+                            <h4>CLUB SANDWICH</h4>
+                            <p>Breast fillet chicken sandwiched between bread with cheese slice, egg and vegetables.</p>
+                            <div class="deal-price">Rs. 600</div>
+                        </div>
+                        <div class="deal-img-box">
+                            <img src="https://assets.indolj.io/upload/1749482056-CLUB%202-JUNE-2025%20(3).JPG?q=10"
+                                alt="Club Sandwich" />
+                            <button type="button" class="plus-btn-sm" aria-label="Add Club Sandwich">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="deal-row-card">
+                        <div class="deal-text">
+                            <h4>Chicken Tikka Sandwich</h4>
+                            <p>Tikka chunks, mint sauce, toasted</p>
+                            <div class="deal-price">Rs. 940</div>
+                        </div>
+                        <div class="deal-img-box">
+                            <img src="https://assets.indolj.io/upload/1749482130-BBQ%202-JUNE-2025%20(10).JPG?q=10"
+                                alt="Chicken Tikka Sandwich" />
+                            <button type="button" class="plus-btn-sm" aria-label="Add Chicken Tikka Sandwich">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="deal-row-card">
+                        <div class="deal-text">
+                            <h4>Grilled Cheese Sandwich</h4>
+                            <p>Triple cheese on toasted bread</p>
+                            <div class="deal-price">Rs. 895</div>
+                        </div>
+                        <div class="deal-img-box">
+                            <img src="https://assets.indolj.io/upload/1749482130-BBQ%202-JUNE-2025%20(10).JPG?q=10"
+                                alt="Grilled Cheese Sandwich" />
+                            <button type="button" class="plus-btn-sm" aria-label="Add Grilled Cheese Sandwich">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="deal-row-card">
+                        <div class="deal-text">
+                            <h4>Crispy Chicken Sandwich</h4>
+                            <p>Fried chicken, coleslaw, garlic mayo</p>
+                            <div class="deal-price">Rs. 945</div>
+                        </div>
+                        <div class="deal-img-box">
+                            <img src="https://assets.indolj.io/upload/1749482130-BBQ%202-JUNE-2025%20(10).JPG?q=10"
+                                alt="Crispy Chicken Sandwich" />
+                            <button type="button" class="plus-btn-sm" aria-label="Add Crispy Chicken Sandwich">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Italian Section -->
+        <section class="menu-section" id="italian">
+            <div class="container">
+
+                <div class="category-banner-wrapper">
+                    <img src="https://assets.indolj.io/upload/1731864033-ITALIAN.png?q=10" alt="Italian Banner"
+                        class="banner-img" />
+                </div>
+
+                <div class="deals-grid">
+
+                    <div class="deal-row-card">
+                        <div class="deal-text">
+                            <h4>Alfredo Fettuccine</h4>
+                            <p>Creamy parmesan sauce with grilled chicken and pasta</p>
+                            <div class="deal-price">Rs. 1036</div>
+                        </div>
+                        <div class="deal-img-box">
+                            <img src="https://assets.indolj.io/upload/1749404438-DSC09790.JPG?q=10"
+                                alt="Alfredo Fettuccine" />
+                            <button type="button" class="plus-btn-sm" aria-label="Add Alfredo Fettuccine">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="deal-row-card">
+                        <div class="deal-text">
+                            <h4>Chicken Chowmein</h4>
+                            <p>Stir-fried noodles with chicken and vegetables</p>
+                            <div class="deal-price">Rs. 521</div>
+                        </div>
+                        <div class="deal-img-box">
+                            <img src="https://assets.indolj.io/upload/1752779236-CHICKEN%20CHOWMEIN.JPG?q=10"
+                                alt="Chicken Chowmein" />
+                            <button type="button" class="plus-btn-sm" aria-label="Add Chicken Chowmein">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="deal-row-card">
+                        <div class="deal-text">
+                            <h4>PARMESAN CHICKEN PASTA</h4>
+                            <p>Serves 1 OR 2 -- Golden-fried chicken breast with penne pasta tossed in a creamy mushroom
+                                sauce, topped with parmesan cheese.
+                            </p>
+                            <div class="deal-price">Rs. 1250</div>
+                        </div>
+                        <div class="deal-img-box">
+                            <img src="https://assets.indolj.io/upload/1746974274-605%20PARMESAN%20CHICKEN%20PASTA.JPG?q=10" alt="Alfredo Fettuccine" />
+                            <button type="button" class="plus-btn-sm" aria-label="Add Alfredo Fettuccine">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="deal-row-card">
+                        <div class="deal-text">
+                            <h4>SPICY PENNE PASTA</h4>
+                            <p>Serves 1 OR 2 -- Penne pasta tossed in a spicy tomato-based sauce, topped with a grilled
+                                chicken breast fillet.</p>
+                            <div class="deal-price">Rs. 1036</div>
+                        </div>
+                        <div class="deal-img-box">
+                            <img src="https://assets.indolj.io/upload/1777584695-604SPICYPENNEPASTA.JPG?q=10"
+                                alt="Alfredo Fettuccine" />
+                            <button type="button" class="plus-btn-sm" aria-label="Add Alfredo Fettuccine">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+        </section>
+
+        <!-- bbq Section -->
+        <section class="menu-section" id="bbq">
+            <div class="container">
+
+                <div class="category-banner-wrapper">
+                    <img src="https://assets.indolj.io/upload/1728136702-BBQ.png?q=10" alt="Italian Banner"
+                        class="banner-img" />
+                </div>
+
+                <div class="deals-grid">
+
+                    <div class="deal-row-card">
+                        <div class="deal-text">
+                            <h4>CHICKEN TIKKA</h4>
+                            <p>  Barbecued quarter chicken marinated in ginger, garlic, red chilies and more. Served with our special BBQ sauce.</p>
+                            <div class="deal-price">Rs. 1036</div>
+                        </div>
+                        <div class="deal-img-box">
+                            <img src="https://assets.indolj.io/upload/1746736392-998%20CHICKEN%20TIKKA%20(CHEST).JPG?q=10"
+                                alt="Alfredo Fettuccine" />
+                            <button type="button" class="plus-btn-sm" aria-label="Add Alfredo Fettuccine">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="deal-row-card">
+                        <div class="deal-text">
+                            <h4>BIHARI TIKKA</h4>
+                            <p> 2 pieces of barbecued quarter chicken marinated in traditional bihari masala . Served with our special BBQ sauce.</p>
+                            <div class="deal-price">Rs. 695</div>
+                        </div>
+                        <div class="deal-img-box">
+                            <img src="https://assets.indolj.io/upload/1749486408-996%20BIHARI%20TIKKA%20(CHEST).JPG?q=10"
+                                alt="Chicken Chowmein" />
+                            <button type="button" class="plus-btn-sm" aria-label="Add Chicken Chowmein">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="deal-row-card">
+                        <div class="deal-text">
+                            <h4>MUTTON CHOPS</h4>
+                            <p>Serves 1 OR 2 -- 5 pcs of mutton chops marinated with various spices and barbecued to perfection on a charcoal grill. </p>
+                            <div class="deal-price">Rs. 2286</div>
+                        </div>
+                        <div class="deal-img-box">
+                            <img src="https://assets.indolj.io/upload/1746736470-908%20MUTTON%20CHOPS.JPG?q=10" alt="Alfredo Fettuccine" />
+                            <button type="button" class="plus-btn-sm" aria-label="Add Alfredo Fettuccine">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="deal-row-card">
+                        <div class="deal-text">
+                            <h4>SHAHI CHATAK BOTI</h4>
+                            <p>serves 1 OR 2 -- Boneless chicken cubes marinated in flavourful spices, topped with cream and barbecued to perfection on a charcoal grill..</p>
+                            <div class="deal-price">Rs. 1436</div>
+                        </div>
+                        <div class="deal-img-box">
+                            <img src="https://assets.indolj.io/upload/1749480190-2-JUNE-2025%20(45).JPG?q=10"
+                                alt="Alfredo Fettuccine" />
+                            <button type="button" class="plus-btn-sm" aria-label="Add Alfredo Fettuccine">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+        </section>
+
+        <!-- roll Section -->
+        <section class="menu-section" id="roll">
+            <div class="container">
+
+                <div class="category-banner-wrapper">
+                    <img src="https://assets.indolj.io/upload/1728136304-Rolls.png?q=10" alt="Italian Banner"
+                        class="banner-img" />
+                </div>
+
+                <div class="deals-grid">
+
+                    <div class="deal-row-card">
+                        <div class="deal-text">
+                            <h4>CRISPY ROLL</h4>
+                            <p>Crunchy fried chicken strips with dynamite sauce rolled in paratha. Great for that crispy bite.</p>
+                            <div class="deal-price">Rs. 345</div>
+                        </div>
+                        <div class="deal-img-box">
+                            <img src="https://assets.indolj.io/upload/1752786013-CRISPY%20ROLL.JPG?q=10"
+                                alt="Alfredo Fettuccine" />
+                            <button type="button" class="plus-btn-sm" aria-label="Add Alfredo Fettuccine">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="deal-row-card">
+                        <div class="deal-text">
+                            <h4>CHICKEN MAYO GARLIC ROLL</h4>
+                            <p>Tender chicken with creamy garlic mayo sauce wrapped in paratha. Rich and garlicky.</p>
+                            <div class="deal-price">Rs. 321</div>
+                        </div>
+                        <div class="deal-img-box">
+                            <img src="https://assets.indolj.io/upload/1746972990-1804%20CHICKEN%20MAYO%20GARLIC%20ROLL.JPG?q=10"
+                                alt="Chicken Chowmein" />
+                            <button type="button" class="plus-btn-sm" aria-label="Add Chicken Chowmein">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="deal-row-card">
+                        <div class="deal-text">
+                            <h4>FIERY WRAP</h4>
+                            <p>
+                                Serves 1 -- Spicy wrap with crispy chicken, sriracha sauce, ice berg and topped with jalapenos rolled in a tortilla.
+                            </p>
+                            <div class="deal-price">Rs. 450</div>
+                        </div>
+                        <div class="deal-img-box">
+                            <img src="https://assets.indolj.io/upload/1772814416-3201FIERYWRAP.JPG?q=10" alt="Alfredo Fettuccine" />
+                            <button type="button" class="plus-btn-sm" aria-label="Add Alfredo Fettuccine">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="deal-row-card">
+                        <div class="deal-text">
+                            <h4>RESHMI KABAB ROLL</h4>
+                            <p>Serves 1 — Your choice of crispy paratha or chapati, filled with juicy, melt-in-the-mouth chicken reshmi kabab, barbecued to perfection and served with our special house sauce.</p>
+                            <div class="deal-price">Rs. 1036</div>
+                        </div>
+                        <div class="deal-img-box">
+                            <img src="https://assets.indolj.io/upload/1752785928-RESHMI%20KABAB%20ROLL%20(2).JPG?q=10"
+                                alt="Alfredo Fettuccine" />
+                            <button type="button" class="plus-btn-sm" aria-label="Add Alfredo Fettuccine">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+        </section>
+
+        <!-- desi tarka Section -->
+        <section class="menu-section" id="desi tarka">
+            <div class="container">
+
+                <div class="category-banner-wrapper">
+                    <img src="https://assets.indolj.io/upload/1762373781-Desi%20Tarka.png?q=10" alt="Italian Banner"
+                        class="banner-img" />
+                </div>
+
+                <div class="deals-grid">
+
+                    <div class="deal-row-card">
+                        <div class="deal-text">
+                            <h4>Alfredo Fettuccine</h4>
+                            <p>Creamy parmesan sauce with grilled chicken and pasta</p>
+                            <div class="deal-price">Rs. 1036</div>
+                        </div>
+                        <div class="deal-img-box">
+                            <img src="https://assets.indolj.io/upload/1749404438-DSC09790.JPG?q=10"
+                                alt="Alfredo Fettuccine" />
+                            <button type="button" class="plus-btn-sm" aria-label="Add Alfredo Fettuccine">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="deal-row-card">
+                        <div class="deal-text">
+                            <h4>Chicken Chowmein</h4>
+                            <p>Stir-fried noodles with chicken and vegetables</p>
+                            <div class="deal-price">Rs. 521</div>
+                        </div>
+                        <div class="deal-img-box">
+                            <img src="https://assets.indolj.io/upload/1752779236-CHICKEN%20CHOWMEIN.JPG?q=10"
+                                alt="Chicken Chowmein" />
+                            <button type="button" class="plus-btn-sm" aria-label="Add Chicken Chowmein">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="deal-row-card">
+                        <div class="deal-text">
+                            <h4>PARMESAN CHICKEN PASTA</h4>
+                            <p>Serves 1 OR 2 -- Golden-fried chicken breast with penne pasta tossed in a creamy mushroom
+                                sauce, topped with parmesan cheese.
+                            </p>
+                            <div class="deal-price">Rs. 1250</div>
+                        </div>
+                        <div class="deal-img-box">
+                            <img src="https://assets.indolj.io/upload/1746974274-605%20PARMESAN%20CHICKEN%20PASTA.JPG?q=10" alt="Alfredo Fettuccine" />
+                            <button type="button" class="plus-btn-sm" aria-label="Add Alfredo Fettuccine">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="deal-row-card">
+                        <div class="deal-text">
+                            <h4>SPICY PENNE PASTA</h4>
+                            <p>Serves 1 OR 2 -- Penne pasta tossed in a spicy tomato-based sauce, topped with a grilled
+                                chicken breast fillet.</p>
+                            <div class="deal-price">Rs. 1036</div>
+                        </div>
+                        <div class="deal-img-box">
+                            <img src="https://assets.indolj.io/upload/1777584695-604SPICYPENNEPASTA.JPG?q=10"
+                                alt="Alfredo Fettuccine" />
+                            <button type="button" class="plus-btn-sm" aria-label="Add Alfredo Fettuccine">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Beverages Section -->
+        <section class="menu-section" id="beverages">
+            <div class="container">
+
+                <div class="category-banner-wrapper">
+                    <img src="b.png" alt="Beverages Banner" class="banner-img" />
+                </div>
+
+                <div class="deals-grid">
+
+                    <div class="deal-row-card">
+                        <div class="deal-text">
+                            <h4>Mineral Water</h4>
+                            <p>Refreshing cold beverage served chilled</p>
+                            <div class="deal-price">Rs. 80</div>
+                        </div>
+                        <div class="deal-img-box">
+                            <img src="https://assets.indolj.io/upload/1717168378-8964000662397-PET_1_62baa96b-8719-42b4-a566-38260f495719_2048x2048.webp?q=10"
+                                alt="Chilled Soft Drink" />
+                            <button type="button" class="plus-btn-sm" aria-label="Add Chilled Soft Drink">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="deal-row-card">
+                        <div class="deal-text">
+                            <h4>CAN DRINK</h4>
+                            <p>250 ml tin.</p>
+                            <div class="deal-price">Rs. 260</div>
+                        </div>
+                        <div class="deal-img-box">
+                            <img src="https://assets.indolj.io/upload/1752787266-1503%20(2).JPG?q=10"
+                                alt="Mint Cooler" />
+                            <button type="button" class="plus-btn-sm" aria-label="Add Mint Cooler">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- POLICY / FOOTER INFO -->
+        <section class="content-section" id="policy">
+            <div class="container">
+                <div class="about-strip">
+                    <div>
+                        <p class="eyebrow">RETURN, REFUND &amp; EXCHANGE POLICY</p>
+                        <h2>Freshness &amp; care in <em>every</em> order</h2>
+                        <p>
+                            If an item is missing, incorrect, or not up to standard upon delivery, please reach out to
+                            our team right away so we can assist you promptly.
+                        </p>
+                    </div>
+                    <img src="https://assets.indolj.io/upload/1749404438-DSC09790.JPG?q=10" alt="Crave and Co Kitchen">
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-brand">
+            
+            <strong>Crave&amp;Co.</strong>
+            <p>Freshly prepared meals, deals, burgers, sandwiches, and more.</p>
+        </div>
+
+        <div>
+            <h3>Quick Links</h3>
+            <a href="#online-deals">Online Deals</a>
+            <a href="#deals">Deals</a>
+            <a href="#burgers">Burgers</a>
+            <a href="#sandwiches">Sandwiches</a>
+        </div>
+
+        <div>
+            <h3>Menu</h3>
+            <a href="#popular">Popular Items</a>
+            <a href="#italian">Italian</a>
+            <a href="#beverages">Beverages</a>
+        </div>
+
+        <div>
+            <h3>Contact &amp; Policy</h3>
+            <a href="tel:02138899998">(021) 38899998</a>
+            <a href="#policy">Return, Refund &amp; Exchange Policy</a>
+        </div>
+
+        <p class="copyright">&copy; 2026 Crave &amp; Co. All rights reserved.</p>
+    </footer>
+
+    <!-- RESERVATION MODAL -->
+    <div class="modal-backdrop" id="reservationModal">
+        <div class="modal reservation-modal">
+            <button type="button" class="modal-close" aria-label="Close Reservation">&times;</button>
+            <h2>Table Reservation</h2>
+            <p class="muted">Book your table at Crave &amp; Co.</p>
+            <form id="reservationForm">
+                <label>
+                    Full Name
+                    <input type="text" name="name" placeholder="Your name" required>
+                </label>
+                <label>
+                    Phone Number
+                    <input type="tel" name="phone" placeholder="03XX-XXXXXXX" required>
+                </label>
+                <div class="form-row">
+                    <label>
+                        Date
+                        <input type="date" name="date" required>
+                    </label>
+                    <label>
+                        Guests
+                        <select name="guests">
+                            <option value="2">2 Guests</option>
+                            <option value="4">4 Guests</option>
+                            <option value="6">6 Guests</option>
+                            <option value="8">8+ Guests</option>
+                        </select>
+                    </label>
+                </div>
+                <label>
+                    Notes (Optional)
+                    <textarea name="notes" rows="3" placeholder="Any special requests..."></textarea>
+                </label>
+                <button type="submit" class="primary-btn">Confirm Reservation</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- CART DRAWER -->
+    <div class="drawer-backdrop" id="cartDrawer">
+        <div class="cart-drawer">
+            <div class="drawer-head">
+                <div>
+                    <small>YOUR ORDER</small>
+                    <h2>Cart</h2>
+                </div>
+                <button type="button" class="modal-close" id="cartClose" aria-label="Close Cart">&times;</button>
+            </div>
+            <div class="cart-items" id="cartItems"></div>
+            <div class="cart-total">
+                <div>
+                    <span>Total</span>
+                    <strong id="cartTotal">Rs. 0</strong>
+                </div>
+                <small>Sales tax calculated separately if applicable.</small>
+                <button type="button" class="primary-btn" id="checkoutBtn">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- TOAST -->
+    <div class="toast" id="toast"></div>
+
+    <!-- CHECKOUT MODAL -->
+    <div class="modal-backdrop" id="checkoutModal">
+        <div class="modal checkout-modal">
+            <button type="button" class="modal-close" id="checkoutClose" aria-label="Close Checkout">&times;</button>
+            <h2>Checkout</h2>
+            <p class="muted">Complete your order details below.</p>
+
+            <form id="checkoutForm">
+                <label>
+                    Full Name
+                    <input type="text" name="customerName" placeholder="Enter your full name" required>
+                </label>
+
+                <label>
+                    Phone Number
+                    <input type="tel" name="customerPhone" placeholder="03XX-XXXXXXX" required>
+                </label>
+
+                <label>
+                    Delivery Address
+                    <textarea name="customerAddress" rows="2" placeholder="House / Street / Area, Karachi"
+                        required></textarea>
+                </label>
+
+                <label>
+                    Payment Method
+                    <select name="paymentMethod" id="paymentMethod" required>
+                        <option value="Cash on Delivery">Cash on Delivery (COD)</option>
+                        <option value="Debit / Credit Card">Debit / Credit Card</option>
+                        <option value="EasyPaisa / JazzCash">EasyPaisa / JazzCash</option>
+                    </select>
+                </label>
+
+                <div class="checkout-summary">
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <strong id="checkoutSubtotal">Rs. 0</strong>
+                    </div>
+                    <div class="summary-row">
+                        <span>Delivery Charges</span>
+                        <strong id="checkoutDelivery">Rs. 150</strong>
+                    </div>
+                    <div class="summary-row grand-total">
+                        <span>Total</span>
+                        <strong id="checkoutGrandTotal">Rs. 0</strong>
+                    </div>
+                </div>
+
+                <button type="submit" class="primary-btn checkout-submit-btn">Place Order</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>

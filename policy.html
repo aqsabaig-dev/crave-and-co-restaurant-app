@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Return, Refund &amp; Exchange Policy | Crave &amp; Co.</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- TAX STRIP -->
+    <div class="tax-strip">
+        All the prices are exclusive of sales tax
+    </div>
+
+    <!-- HEADER -->
+    <header class="topbar">
+
+        <div class="header-left">
+
+            <button type="button" class="pill pickup" id="pickupBtn">
+                <span class="round-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                </span>
+
+                <span>
+                    <small>PICKUP</small>
+                    <b>CRAVE &amp; CO.</b>
+                </span>
+
+                <span>&rsaquo;</span>
+            </button>
+
+            <a href="tel:02138899998" class="pill phone">
+                <span class="round-icon">
+                    <i class="fa-solid fa-phone"></i>
+                </span>
+                <b>(021) 38899998</b>
+            </a>
+
+        </div>
+
+        <!-- LOGO -->
+        <a href="index.html#home" class="brand">
+            
+            <strong>Crave&amp;Co.</strong>
+            <small>EST. 2011</small>
+        </a>
+
+        <div class="header-right">
+
+            <button type="button" class="reservation-btn" id="reservationOpen">
+                Reservation Form
+            </button>
+
+            <button type="button" class="icon-btn" id="cartOpen" aria-label="Open Cart">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span id="cartCount">0</span>
+            </button>
+
+            <button type="button" class="icon-btn menu-open" id="menuOpen" aria-label="Open Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+        </div>
+
+    </header>
+
+    <!-- SIDEBAR NAVIGATION -->
+    <aside class="nav-drawer" id="navDrawer" aria-label="Main Navigation">
+
+        <div class="drawer-header">
+            <h3>Crave &amp; Co.</h3>
+            <button type="button" class="drawer-close" id="drawerClose" aria-label="Close Menu">
+                &times;
+            </button>
+        </div>
+
+        <div class="drawer-content">
+
+            <a href=".html#home" class="drawer-btn">
+                <i class="fa-solid fa-house"></i>
+                <span>Home</span>
+            </a>
+
+            <a href=".html#online-deals" class="drawer-btn">
+                <i class="fa-solid fa-tags"></i>
+                <span>Online Deals</span>
+            </a>
+
+            <a href="#reservationModal" class="drawer-btn" id="drawerReservation">
+                <i class="fa-regular fa-calendar-check"></i>
+                <span>Reservation Form</span>
+            </a>
+
+            <a href="policy.html" class="drawer-btn">
+                <i class="fa-regular fa-file-lines"></i>
+                <span>Return, Refund &amp; Exchange Policy</span>
+            </a>
+
+            <!-- MENU DROPDOWN -->
+            <div class="drawer-dropdown">
+
+                <button type="button" class="drawer-btn dropdown-toggle" id="menuDropdownBtn">
+                    <div class="btn-left">
+                        <i class="fa-solid fa-utensils"></i>
+                        <span>Menu</span>
+                    </div>
+                    <i class="fa-solid fa-chevron-down dropdown-arrow"></i>
+                </button>
+
+                <div class="sub-menu" id="subMenu">
+                    <a href=".html#popular">Popular Items</a>
+                    <a href=".html#deals">Deals</a>
+                    <a href=".html#burgers">Burgers</a>
+                    <a href=".html#sandwiches">Sandwiches</a>
+                    <a href=".html#italian">Italian</a>
+                    <a href=".html#beverages">Beverages</a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+    <!-- OVERLAY -->
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+
+    <!-- MAIN POLICY CONTENT -->
+    <main class="policy-page">
+        <div class="container">
+
+            <!-- HERO BANNER -->
+            <div class="about-strip policy-hero">
+                <div>
+                    <span class="policy-pill-tag">CUSTOMER CARE &amp; QUALITY ASSURANCE</span>
+                    <h2>Return, Refund &amp; <em>Exchange</em> Policy</h2>
+                    <p>
+                        At Crave &amp; Co., every meal is prepared fresh to order. If something isn't quite right
+                        with your order, our support team is here to assist you quickly, transparently, and fairly.
+                    </p>
+                </div>
+                <img src="https://assets.indolj.io/upload/1749404438-DSC09790.JPG?q=10"
+                    alt="Freshly prepared dish at Crave and Co">
+            </div>
+
+            <!-- POLICY CARDS -->
+            <div class="policy-grid">
+
+                <article class="policy-card">
+                    <div class="policy-card-top">
+                        <span class="policy-num">01</span>
+                        <i class="fa-solid fa-rotate-left"></i>
+                    </div>
+                    <h3>Order Returns &amp; Quality Issues</h3>
+                    <p>
+                        Because our meals and deals are freshly cooked per order, opened or partially consumed food
+                        cannot be returned for general resale. However, if your order arrives spilled, damaged,
+                        incorrect, or below quality standards, let us know right away upon delivery or pickup.
+                    </p>
+                </article>
+
+                <article class="policy-card">
+                    <div class="policy-card-top">
+                        <span class="policy-num">02</span>
+                        <i class="fa-solid fa-arrows-rotate"></i>
+                    </div>
+                    <h3>Exchanges &amp; Replacements</h3>
+                    <p>
+                        If you receive the wrong item or a missing item from a deal, we will arrange a replacement or
+                        exchange at no extra delivery cost once verified. Please keep the item and packaging available if
+                        a replacement is requested.
+                    </p>
+                </article>
+
+                <article class="policy-card">
+                    <div class="policy-card-top">
+                        <span class="policy-num">03</span>
+                        <i class="fa-solid fa-wallet"></i>
+                    </div>
+                    <h3>Refund Eligibility &amp; Process</h3>
+                    <p>
+                        Refunds or order credits apply when an item is unavailable after ordering, an order is
+                        cancelled before kitchen prep begins, or a verified issue cannot be resolved with a replacement.
+                        Approved refunds are processed back to your payment method or as credit.
+                    </p>
+                </article>
+
+                <article class="policy-card">
+                    <div class="policy-card-top">
+                        <span class="policy-num">04</span>
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+                    <h3>Reporting Window &amp; Direct Line</h3>
+                    <p>
+                        Please reach out within <strong>30 minutes</strong> of receiving your order so we can resolve
+                        it promptly. For urgent order assistance, call our support line at
+                        <a href="tel:02138899998">(021) 38899998</a> or submit the request form below.
+                    </p>
+                </article>
+
+            </div>
+
+            <!-- CONTACT / REFUND REQUEST FORM SECTION -->
+            <section class="policy-contact-section" id="refund-request">
+                <div class="policy-contact-grid">
+
+                    <div class="policy-contact-info">
+                        <span class="policy-pill-tag">SUPPORT &amp; REFUND REQUEST</span>
+                        <h3>Need help with a recent order?</h3>
+                        <p>
+                            Share your order details and issue type below. Our team reviews refund, exchange, and
+                            feedback requests as quickly as possible.
+                        </p>
+
+                        <div class="contact-meta-list">
+                            <div class="contact-meta-item">
+                                <i class="fa-solid fa-phone"></i>
+                                <div>
+                                    <strong>Support Phone</strong>
+                                    <span>(021) 38899998</span>
+                                </div>
+                            </div>
+                            <div class="contact-meta-item">
+                                <i class="fa-solid fa-stopwatch"></i>
+                                <div>
+                                    <strong>Response Window</strong>
+                                    <span>Within 30 minutes for active order issues</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <a href=".html" class="primary-btn policy-back-btn">Back to Menu</a>
+                    </div>
+
+                    <form class="policy-form-card" id="refundRequestForm">
+                        <div class="form-row">
+                            <label>
+                                Full Name
+                                <input type="text" name="fullName" placeholder="Your full name" required>
+                            </label>
+                            <label>
+                                Phone Number
+                                <input type="tel" name="phone" placeholder="03XX-XXXXXXX" required>
+                            </label>
+                        </div>
+
+                        <div class="form-row">
+                            <label>
+                                Order / Receipt Reference
+                                <input type="text" name="orderRef" placeholder="e.g. ORD-1042" required>
+                            </label>
+                            <label>
+                                Request Type
+                                <select name="requestType" required>
+                                    <option value="Refund Request">Refund Request</option>
+                                    <option value="Item Exchange / Missing Item">Item Exchange / Missing Item</option>
+                                    <option value="Quality Feedback">Quality Feedback</option>
+                                    <option value="General Inquiry">General Inquiry</option>
+                                </select>
+                            </label>
+                        </div>
+
+                        <label>
+                            Details / Message
+                            <textarea name="message" rows="4"
+                                placeholder="Describe what happened with your order..." required></textarea>
+                        </label>
+
+                        <button type="submit" class="primary-btn policy-submit-btn">Submit Request</button>
+                    </form>
+
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-brand">
+            
+            <strong>Crave&amp;Co.</strong>
+            <p>Freshly prepared meals, deals, burgers, sandwiches, and more.</p>
+        </div>
+
+        <div>
+            <h3>Quick Links</h3>
+            <a href=".html#online-deals">Online Deals</a>
+            <a href=".html#deals">Deals</a>
+            <a href=".html#burgers">Burgers</a>
+            <a href=".html#sandwiches">Sandwiches</a>
+        </div>
+
+        <div>
+            <h3>Menu</h3>
+            <a href=".html#popular">Popular Items</a>
+            <a href=".html#italian">Italian</a>
+            <a href=".html#beverages">Beverages</a>
+        </div>
+
+        <div>
+            <h3>Contact &amp; Policy</h3>
+            <a href="tel:02138899998">(021) 38899998</a>
+            <a href="policy.html">Return, Refund &amp; Exchange Policy</a>
+        </div>
+
+        <p class="copyright">&copy; 2026 Crave &amp; Co. All rights reserved.</p>
+    </footer>
+
+    <!-- RESERVATION MODAL -->
+    <div class="modal-backdrop" id="reservationModal">
+        <div class="modal reservation-modal">
+            <button type="button" class="modal-close" aria-label="Close Reservation">&times;</button>
+            <h2>Table Reservation</h2>
+            <p class="muted">Book your table at Crave &amp; Co.</p>
+            <form id="reservationForm">
+                <label>
+                    Full Name
+                    <input type="text" name="name" placeholder="Your name" required>
+                </label>
+                <label>
+                    Phone Number
+                    <input type="tel" name="phone" placeholder="03XX-XXXXXXX" required>
+                </label>
+                <div class="form-row">
+                    <label>
+                        Date
+                        <input type="date" name="date" required>
+                    </label>
+                    <label>
+                        Guests
+                        <select name="guests">
+                            <option value="2">2 Guests</option>
+                            <option value="4">4 Guests</option>
+                            <option value="6">6 Guests</option>
+                            <option value="8">8+ Guests</option>
+                        </select>
+                    </label>
+                </div>
+                <label>
+                    Notes (Optional)
+                    <textarea name="notes" rows="3" placeholder="Any special requests..."></textarea>
+                </label>
+                <button type="submit" class="primary-btn">Confirm Reservation</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- CART DRAWER -->
+    <div class="drawer-backdrop" id="cartDrawer">
+        <div class="cart-drawer">
+            <div class="drawer-head">
+                <div>
+                    <small>YOUR ORDER</small>
+                    <h2>Cart</h2>
+                </div>
+                <button type="button" class="modal-close" id="cartClose" aria-label="Close Cart">&times;</button>
+            </div>
+            <div class="cart-items" id="cartItems"></div>
+            <div class="cart-total">
+                <div>
+                    <span>Total</span>
+                    <strong id="cartTotal">Rs. 0</strong>
+                </div>
+                <small>Sales tax calculated separately if applicable.</small>
+                <button type="button" class="primary-btn" id="checkoutBtn">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- TOAST -->
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
